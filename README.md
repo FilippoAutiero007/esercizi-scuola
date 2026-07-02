@@ -7,8 +7,7 @@ Raccolta completa di esercizi scolastici di programmazione, progettazione databa
 ```
 repo_esercizi/
 ├── CSharp_Console/          # 18 esercizi - Applicazioni console C#
-├── CSharp_WindowsForms/     # 27 esercizi - Applicazioni Windows Forms C#
-├── CSharp_Games/            # 7 esercizi - Giochi C#
+├── CSharp_WindowsForms/     # 34 esercizi - Applicazioni Windows Forms C#
 ├── Web/                     # 7 esercizi - HTML/CSS/JS/PHP
 └── Database_Design/         # 21 esercizi - Progettazione database
 ```
@@ -73,11 +72,6 @@ Ogni esercizio è un file `.zip` indipendente contenente:
 | `VLAB_GestionePecore.zip` | Gestione allevamento pecore |
 | `EsTh1.5)TestCooperAutiero.zip` | Calcolo e valutazione Test di Cooper |
 | `EsTh1.8)Gestione_del_conto_corrente.zip` | Gestione conto corrente bancario |
-
-## 📁 CSharp_Games — Giochi C#
-
-| File | Descrizione |
-|------|-------------|
 | `Forza4FilippoAutiero.zip` | Gioco Forza 4 (Connect Four) con grafica personalizzata |
 | `EsLab2.3.2)GiocoImpiccatoAutiero.zip` | Gioco dell'Impiccato con immagini |
 | `EsLab3.3.2)brawler.zip` | Picchiaduro a scorrimento |
