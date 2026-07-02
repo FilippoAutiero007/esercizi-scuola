@@ -8,7 +8,7 @@ Raccolta completa di esercizi scolastici di programmazione, progettazione databa
 repo_esercizi/
 ├── CSharp_Console/          # 18 esercizi - Applicazioni console C#
 ├── CSharp_WindowsForms/     # 34 esercizi - Applicazioni Windows Forms C#
-├── Web/                     # 7 esercizi - HTML/CSS/JS/PHP
+├── Web/                     # 19 esercizi - HTML/CSS/JS/PHP
 └── Database_Design/         # 21 esercizi - Progettazione database
 ```
 
@@ -80,7 +80,7 @@ Ogni esercizio è un file `.zip` indipendente contenente:
 | `EsLab3.1.22a)Affondo_le_parole_step1_Autiero.zip` | Gioco "Affondo le Parole" |
 | `Il_Matto_Scacco_ME.zip` | Gioco degli Scacchi |
 
-## 📁 Web — Sviluppo Web
+## 📁 Web — Sviluppo Web (PHP + HTML/CSS/JS)
 
 | File | Descrizione |
 |------|-------------|
@@ -91,6 +91,18 @@ Ogni esercizio è un file `.zip` indipendente contenente:
 | `EsLab)Html_Bootstrap.zip` | Esercizio combinato HTML + Bootstrap |
 | `panini_PHP.zip` | Negozio panini online (PHP + MySQL) |
 | `paninov32_PHP.zip` | Negozio panini online (v2 migliorata) |
+| `EsLab1.2)TabellineAutiero.zip` | Tabella pitagorica 10x10 con Bootstrap |
+| `EsLab1.4)TombolaAutiero.zip` | Griglia Tombola 1-90 con Bootstrap |
+| `EsLab1.6a NEW)Mod.UsersLoginArray.zip` | Login/registrazione con array in sessione |
+| `EsLab1.6d)Mod.Users.zip` | Gestione utenti DB + CRUD panini/mouse |
+| `EsLab1.6e)Mod.Users.zip` | Gestione utenti con array in sessione |
+| `EsLab1.6m) Integrazione verifica.zip` | Auth DB + CRUD panini (prepared statements) |
+| `prova1.zip` | CRUD panini in sessione (single-page) |
+| `public_autiero.zip` | Gestione utenti DB con recupero password via email |
+| `VF-BastariFederico.zip` | CRUD maglie sportive con PDO |
+| `VF1)OnePage.zip` | CRUD mouse in sessione (single-page) |
+| `VF2.zip` | CRUD fazzoletti con MySQL |
+| `tests.zip` | Test connessione database MySQL |
 
 ## 📁 Database_Design — Progettazione Database
 

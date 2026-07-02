@@ -1,0 +1,100 @@
+================================================================
+ DESCRIZIONE COMPLETA ESERCIZI WEB - Filippo Autiero
+================================================================
+
+Elenco completo degli esercizi PHP sviluppati, con obiettivo e 
+descrizione per ciascuno.
+
+================================================================
+
+1. EsLab1.2)TabellineAutiero.zip
+   ----------------------------------------
+   Obiettivo: Genera una tabella pitagorica 10x10 utilizzando cicli
+   annidati in PHP. Visualizza una tabella HTML con stili Bootstrap
+   che mostra i prodotti delle moltiplicazioni tra numeri da 0 a 10,
+   con intestazioni di riga e colonna.
+
+2. EsLab1.4)TombolaAutiero.zip
+   ----------------------------------------
+   Obiettivo: Genera una griglia della Tombola italiana mostrando i
+   numeri da 1 a 90 in una tabella HTML con stili Bootstrap. Ogni
+   riga contiene 10 numeri. Esercizio base di cicli PHP e generazione
+   di tabelle HTML.
+
+3. EsLab1.6a NEW)Mod.UsersLoginArray.zip
+   ----------------------------------------
+   Obiettivo: Sistema di login/registrazione semplice che memorizza
+   le credenziali utente in un array PHP in sessione (senza database).
+   Se un username non esiste, viene registrato automaticamente al primo
+   tentativo di login. Se esiste e la password corrisponde, l'utente
+   viene autenticato.
+
+4. EsLab1.6d)Mod.Users.zip
+   ----------------------------------------
+   Obiettivo: Sistema completo di gestione utenti con database MySQL.
+   Include registrazione, login, logout, recupero password con codice
+   di verifica e aggiornamento password. Integra anche un catalogo
+   CRUD di Panini (su database) e un catalogo Mouse (in sessione).
+   Architettura OOP con classi Model e Business Logic.
+
+5. EsLab1.6e)Mod.Users.zip
+   ----------------------------------------
+   Obiettivo: Sistema di gestione utenti basato su array in sessione
+   (senza database). Include 3 utenti pre-caricati (gianni, filippo,
+   luigi). Supporta registrazione, login, logout e tracciamento
+   visite tramite cookie. Architettura OOP con Model e BL.
+
+6. EsLab1.6m) Integrazione verifica.zip
+   ----------------------------------------
+   Obiettivo: Esercizio integrato che combina autenticazione utenti
+   (con database MySQL) e sistema CRUD per gestione panini. Include
+   registrazione, login, recupero password via email con codice di
+   verifica e aggiornamento password. Utilizza prepared statements
+   per prevenire SQL injection.
+
+7. prova1.zip
+   ----------------------------------------
+   Obiettivo: Applicazione CRUD per catalogo panini basata su array
+   in sessione (senza database). Permette di inserire, modificare ed
+   eliminare panini (nome, descrizione, prezzo). Single-page con form
+   adattivo tra modalità inserimento e modifica. Architettura OOP.
+
+8. public_autiero.zip
+   ----------------------------------------
+   Obiettivo: Sistema completo di gestione utenti con database MySQL.
+   Include registrazione, login, logout, recupero password tramite
+   email (codice alfanumerico a 6 caratteri via PHP mail()) e
+   aggiornamento password. Utilizza hash MD5. Include dump del
+   database. Architettura MVC-like.
+
+9. VF-BastariFederico.zip
+   ----------------------------------------
+   Obiettivo: Sistema di gestione maglie sportive con database MySQL
+   e PDO. Supporta CRUD completo: creazione, modifica, eliminazione
+   maglie con filtro per taglia. Memorizza marca, taglia, colore,
+   negozio, tipo, prezzo e data arrivo. Architettura a 3 layer.
+
+10. VF1)OnePage.zip
+    ----------------------------------------
+    Obiettivo: Catalogo CRUD di mouse (informatica) basato su array
+    in sessione. Inserimento, modifica ed eliminazione (nome, marca,
+    prezzo). Form singolo che si adatta tra modalità "Inserisci" e
+    "Salva Modifica". Architettura OOP.
+
+11. VF2.zip
+    ----------------------------------------
+    Obiettivo: Catalogo CRUD di fazzoletti con database MySQL.
+    Memorizza marca, numero pezzi, prezzo e data di produzione.
+    Gestione azioni switch-based (inserisci, modifica, aggiorna,
+    elimina). Architettura a 3 layer con Model, BL e classe DB.
+
+12. tests.zip
+    ----------------------------------------
+    Obiettivo: Script di test per connessione al database MySQL.
+    Tenta la connessione usando credenziali da inc/db.inc.php,
+    esegue query SELECT 1 e mostra risultato/errore. Utile per
+    verificare configurazione connessione DB.
+
+================================================================
+ Tutti gli esercizi sviluppati da: Filippo Autiero
+================================================================
